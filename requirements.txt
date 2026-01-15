@@ -1,0 +1,9 @@
+# Requirements file intentionally left empty.
+#
+# This Vercel deployment uses only Python's standard library and custom
+# modules included in this repository.  Heavy dependencies such as
+# numpy, pandas, py-vollib or optionlab are not required for the
+# current version and would exceed the serverless function size
+# limitation.  If you extend this project to use additional
+# libraries, list them here.  Be mindful of Vercel's 250 MB unzipped
+# limit for Python functions.
